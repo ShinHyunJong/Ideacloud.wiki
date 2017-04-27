@@ -1,4 +1,4 @@
-<img src="https://github.com/ShinHyunJong/Ideacloud/blob/master/public/img/ideaf.png" width="250" style="text-align:center;">
+<img src="https://github.com/ShinHyunJong/Ideacloud/blob/master/public/img/ideaf.png" width="150"><br>
 # Details about Ideacloud.
 
 ## Installation.
