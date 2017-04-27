@@ -7,7 +7,7 @@
 2.  For database, I used Mysql so, you need to install Mysql too. [MySql Download](https://www.mysql.com/downloads/)
 3.  Clone [Ideacloud](https://github.com/ShinHyunJong/Ideacloud).
 4.  In Project file you have to make .env file and copy this code.
-![env](https://github.com/ShinHyunJong/Ideacloud/blob/master/img/env.png)
+
 
 
 
