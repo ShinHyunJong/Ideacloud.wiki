@@ -17,6 +17,12 @@ In your main page, on the left sidebar you can see input section. You can add Id
 When you enter your ideas, they are going through Ideacontroller-> Create,Store function with POST method. 
 In functions, there is a code which can save or import data to database.
 I used Sequel Pro to visualize and manage by data. 
+In order to make these, I have to make Idea Model.
+
+1. I needed to make Idea Model
+2. Make migration Idea table
+3. In Factory, I make fake database with Faker->name.
+4. In controller, I made functions.
 
 
 ### Desktop App Package Tool -> PHP desktop.
