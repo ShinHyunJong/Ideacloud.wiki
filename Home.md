@@ -21,7 +21,7 @@ I used Sequel Pro to visualize and manage by data.
 
 ### Desktop App Package Tool -> PHP desktop.
 PHP desktop is a DesktopApp development tool for PHP. Since Laravel is PHP framework, Laravel can also be packaged to DesktopApp but only Window version which is .exe file.
-<img src="https://github.com/ShinHyunJong/Ideacloud/blob/master/public/img/app.png" width="150"><br>
+<img src="https://github.com/ShinHyunJong/Ideacloud/blob/master/img/app.png" width="150"><br>
 
 
 
